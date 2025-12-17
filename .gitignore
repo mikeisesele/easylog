@@ -73,3 +73,7 @@ out/
 # misc
 *.DS_Store
 /gradle-user-home/
+
+# Exported archives
+*.zip
+*.tar.gz
